@@ -9,7 +9,7 @@ You can find the source code of a simple Asteroids clone written with Game2D on 
 
 ## Dependencies
 Game2D requires the following external modules:
-* muttley inifile handler for loading and saving of game settings.
+* **muttley inifile handler** for loading and saving of game settings.
 
 ## Game2D Current Features
 * engine
