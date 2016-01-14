@@ -4,12 +4,16 @@ _! in development, use at your own risk !_
 
 Game2D is a game engine for Blitzmax. Functionality will expand while games get written. It is not yet known what the full feature set of this engine will be but there are planned and considered features on the bottom of this page.
 
-You can find the source code of a simple Asteroids clone written with Game2D on Github. (link to follow)
+You can find the source code of a few simple games written with Game2D here on Github:
+
+* [Asteroids](https://github.com/wiebow/asteroids.game2d)
+* [Scramble RND](https://github.com/wiebow/scramblernd.game2d)
 
 
 ## Dependencies
 Game2D requires the following external modules:
-* **muttley inifile handler** for loading and saving of game settings.
+* [muttley inifile handler](https://bitbucket.org/muttley/muttley.inifilehandler) for loading and saving of game settings
+* [MaxUnit](https://github.com/maxmods/bah.mod/tree/master/maxunit.mod) to run the unit tests. Not required to use the framework!
 
 ## Game2D Current Features
 * engine
