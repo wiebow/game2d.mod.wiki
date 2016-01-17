@@ -40,6 +40,7 @@ Game2D requires the following external modules:
   * virtual resolution, aspect ratios
   * render state push and pop
   * render layers
+  * consistent palette
 * game entities
   * entity manager (render layers, entity groups)
   * image entity
